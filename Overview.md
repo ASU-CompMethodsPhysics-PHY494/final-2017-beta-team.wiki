@@ -5,33 +5,33 @@ Import modules
 ===========================
 Known Constants
 ---------------------------
-hydrogen mass
-helium mass
-speed of light
-gravitational constant
-Boltzmann's constant
-radiation constant
+hydrogen mass,
+helium mass,
+speed of light,
+gravitational constant,
+Boltzmann's constant,
+radiation constant,
 
 ===========================
 Model Parameters
 ---------------------------
-gamma
-mean molecular mass
-initial temperature
+gamma,
+mean molecular mass,
+initial temperature,
 
 ===========================
 Auxiliary Functions 
 ---------------------------
 
-Jeans radius(M)
-speed of sound in gas(T)
-area of shell(r,T) # outer radius
-volume of shell(r,T)
-radiation pressure(T)
-gas pressure(m,r,T)
-mass internal of radius(r)
-gravity pressure(r)
-gravitational potential(r)
+Jeans radius(M),
+speed of sound in gas(T),
+area of shell(r,T) # outer radius,
+volume of shell(r,T),
+radiation pressure(T),
+gas pressure(m,r,T),
+mass internal of radius(r),
+gravity pressure(r),
+gravitational potential(r),
 
 ============================
 Main Problem
