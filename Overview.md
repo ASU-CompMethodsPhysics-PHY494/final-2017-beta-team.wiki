@@ -58,7 +58,7 @@ tol_shell = termination tolerance for hydrostatic equilibrium
 
 6) make radius array for cloud that is sufficiently small compared to initial sound speed
 
-7) break up the cloud into 'N_shells' shells with width = (sound speed) x (delta t). Assign the shell boundaries to the nearest index in cloud radius array
+7) break up the cloud into 'N_shells' shells
 
 8) create panda data frame with empty arrays:
 ['element'], (dimension)
